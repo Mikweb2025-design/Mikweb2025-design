@@ -26,11 +26,11 @@ $ systemctl status daniele-michelin
 
 #### Latest from the blog
 <!-- BLOG:START -->
+- [“I can't create a CNAME for my root domain” – why that's correct and what to do instead](https://daniele-michelin.com/en/blog/cname-at-zone-apex/) · 2026-12-01
+- [n8n × Nextcloud #1: the morning briefing from calendar and tasks, straight into Talk](https://daniele-michelin.com/en/blog/n8n-nextcloud-1-morning-briefing/) · 2026-12-01
 - [Incident note: HTTP 502 Bad Gateway (nginx, PHP-FPM): how to fix](https://daniele-michelin.com/en/blog/incident-note-http-502/) · 2026-11-30
 - [Why I insist on citations in RAG systems](https://daniele-michelin.com/en/blog/rag-citations/) · 2026-11-28
 - [Paperwork Killer: photograph a letter, send it by WhatsApp, and the workflow handles deadline and filing](https://daniele-michelin.com/en/blog/paperwork-killer-letter-by-whatsapp/) · 2026-11-27
-- [Scam Live Map: what German police report about phone scams and phishing right now, on one map](https://daniele-michelin.com/en/blog/scam-live-map-police-reports/) · 2026-11-26
-- [n8n workflow #3: a warning before a TLS certificate expires](https://daniele-michelin.com/en/blog/n8n-week-3-certificates-expiring/) · 2026-11-26
 <!-- BLOG:END -->
 
 #### Free tools & reference for admins
