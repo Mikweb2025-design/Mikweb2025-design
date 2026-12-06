@@ -26,11 +26,11 @@ $ systemctl status daniele-michelin
 
 #### Latest from the blog
 <!-- BLOG:START -->
+- [Incident note: nginx: upstream sent too big header – fix](https://daniele-michelin.com/en/blog/incident-note-nginx-too-big-header/) · 2026-12-06
+- [n8n workflow #22: the air window that tells you when to ventilate today](https://daniele-michelin.com/en/blog/n8n-week-22-air-window/) · 2026-12-06
 - [n8n workflow #4: the Wikimedia picture of the day on your phone every morning](https://daniele-michelin.com/en/blog/n8n-week-4-picture-of-the-day/) · 2026-12-03
 - [Incident note: Let's Encrypt acme:error:unauthorized: fix](https://daniele-michelin.com/en/blog/incident-note-acme-unauthorized/) · 2026-12-02
 - [“I can't create a CNAME for my root domain” – why that's correct and what to do instead](https://daniele-michelin.com/en/blog/cname-at-zone-apex/) · 2026-12-01
-- [n8n × Nextcloud #1: the morning briefing from calendar and tasks, straight into Talk](https://daniele-michelin.com/en/blog/n8n-nextcloud-1-morning-briefing/) · 2026-12-01
-- [Incident note: HTTP 502 Bad Gateway (nginx, PHP-FPM): how to fix](https://daniele-michelin.com/en/blog/incident-note-http-502/) · 2026-11-30
 <!-- BLOG:END -->
 
 #### Free tools & reference for admins
