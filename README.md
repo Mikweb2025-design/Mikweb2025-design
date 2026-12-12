@@ -26,11 +26,11 @@ $ systemctl status daniele-michelin
 
 #### Latest from the blog
 <!-- BLOG:START -->
+- [Incident note: MySQL error 2002: can't connect through socket](https://daniele-michelin.com/en/blog/incident-note-mysql-2002-socket/) · 2026-12-12
 - [n8n workflow #5: catch domain expiry in time, with RDAP instead of WHOIS](https://daniele-michelin.com/en/blog/n8n-week-5-domain-expiry/) · 2026-12-10
 - [PTR record and reverse DNS: why big providers reject mail from your own server](https://daniele-michelin.com/en/blog/ptr-record-mail-server-reverse-dns/) · 2026-12-10
 - [Reproduce first, then fix: my most important rule in support](https://daniele-michelin.com/en/blog/reproduce-before-fixing/) · 2026-12-07
 - [Incident note: nginx: upstream sent too big header – fix](https://daniele-michelin.com/en/blog/incident-note-nginx-too-big-header/) · 2026-12-06
-- [n8n workflow #22: the air window that tells you when to ventilate today](https://daniele-michelin.com/en/blog/n8n-week-22-air-window/) · 2026-12-06
 <!-- BLOG:END -->
 
 #### Free tools & reference for admins
