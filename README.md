@@ -26,11 +26,11 @@ $ systemctl status daniele-michelin
 
 #### Latest from the blog
 <!-- BLOG:START -->
+- [n8n workflow #6: an earthquake alert for your own region, with USGS data](https://daniele-michelin.com/en/blog/n8n-week-6-earthquake-alert/) · 2026-12-17
 - [S3 has no real folders: what prefixes mean for renaming, listing and costs](https://daniele-michelin.com/en/blog/s3-folders-prefixes/) · 2026-12-16
 - [Incident note: SAML: signature validation failed in Nextcloud](https://daniele-michelin.com/en/blog/incident-note-saml-signature-validation-failed/) · 2026-12-14
 - [Searching internal documents with AI without sending them to the cloud](https://daniele-michelin.com/en/blog/local-ai-internal-documents/) · 2026-12-13
 - [Incident note: MySQL error 2002: can't connect through socket](https://daniele-michelin.com/en/blog/incident-note-mysql-2002-socket/) · 2026-12-12
-- [n8n workflow #5: catch domain expiry in time, with RDAP instead of WHOIS](https://daniele-michelin.com/en/blog/n8n-week-5-domain-expiry/) · 2026-12-10
 <!-- BLOG:END -->
 
 #### Free tools & reference for admins
