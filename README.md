@@ -26,11 +26,11 @@ $ systemctl status daniele-michelin
 
 #### Latest from the blog
 <!-- BLOG:START -->
-- [Incident note: PHP: allowed memory size exhausted – how to fix](https://daniele-michelin.com/en/blog/incident-note-php-memory-exhausted/) · 2026-12-20
-- [What a good escalation ticket to development contains](https://daniele-michelin.com/en/blog/escalation-ticket-to-development/) · 2026-12-19
-- [n8n workflow #6: an earthquake alert for your own region, with USGS data](https://daniele-michelin.com/en/blog/n8n-week-6-earthquake-alert/) · 2026-12-17
-- [S3 has no real folders: what prefixes mean for renaming, listing and costs](https://daniele-michelin.com/en/blog/s3-folders-prefixes/) · 2026-12-16
-- [Incident note: SAML: signature validation failed in Nextcloud](https://daniele-michelin.com/en/blog/incident-note-saml-signature-validation-failed/) · 2026-12-14
+- [Screenshot in, diagnosis out: this n8n workflow reads error pages and replies with cause and commands](https://daniele-michelin.com/en/blog/error-photo-diagnosis-n8n/) · 2026-12-22
+- [Secure your website for the holidays: 9 checks before you log off](https://daniele-michelin.com/en/blog/website-holiday-checklist-before-christmas/) · 2026-12-22
+- [Opus 5.6 is here in Claude Code: 5 things to do right now](https://daniele-michelin.com/en/blog/claude-code-opus-5-6/) · 2026-12-22
+- [502 Bad Gateway or 504 Gateway Timeout: what the difference tells you about the cause](https://daniele-michelin.com/en/blog/502-bad-gateway-vs-504-gateway-timeout/) · 2026-12-22
+- [n8n × Nextcloud #2: invoices that file themselves: PDF → data → payment task](https://daniele-michelin.com/en/blog/n8n-nextcloud-2-invoices-file-themselves/) · 2026-12-22
 <!-- BLOG:END -->
 
 #### Free tools & reference for admins
