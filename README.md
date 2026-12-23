@@ -26,11 +26,11 @@ $ systemctl status daniele-michelin
 
 #### Latest from the blog
 <!-- BLOG:START -->
+- [Silent night, servers bright: an n8n workflow that only wakes you over Christmas when it has to](https://daniele-michelin.com/en/blog/silent-night-holiday-monitoring-n8n/) · 2026-12-23
 - [Screenshot in, diagnosis out: this n8n workflow reads error pages and replies with cause and commands](https://daniele-michelin.com/en/blog/error-photo-diagnosis-n8n/) · 2026-12-22
 - [Secure your website for the holidays: 9 checks before you log off](https://daniele-michelin.com/en/blog/website-holiday-checklist-before-christmas/) · 2026-12-22
 - [Opus 5.6 is here in Claude Code: 5 things to do right now](https://daniele-michelin.com/en/blog/claude-code-opus-5-6/) · 2026-12-22
 - [502 Bad Gateway or 504 Gateway Timeout: what the difference tells you about the cause](https://daniele-michelin.com/en/blog/502-bad-gateway-vs-504-gateway-timeout/) · 2026-12-22
-- [n8n × Nextcloud #2: invoices that file themselves: PDF → data → payment task](https://daniele-michelin.com/en/blog/n8n-nextcloud-2-invoices-file-themselves/) · 2026-12-22
 <!-- BLOG:END -->
 
 #### Free tools & reference for admins
