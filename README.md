@@ -26,11 +26,11 @@ $ systemctl status daniele-michelin
 
 #### Latest from the blog
 <!-- BLOG:START -->
+- [Incident note: SSH: Permission denied (publickey) – fix](https://daniele-michelin.com/en/blog/incident-note-ssh-permission-denied-publickey/) · 2026-12-26
 - [n8n workflow #7: every morning one event from “on this day” on Wikipedia](https://daniele-michelin.com/en/blog/n8n-week-7-on-this-day/) · 2026-12-24
 - [Silent night, servers bright: an n8n workflow that only wakes you over Christmas when it has to](https://daniele-michelin.com/en/blog/silent-night-holiday-monitoring-n8n/) · 2026-12-23
 - [Screenshot in, diagnosis out: this n8n workflow reads error pages and replies with cause and commands](https://daniele-michelin.com/en/blog/error-photo-diagnosis-n8n/) · 2026-12-22
 - [Secure your website for the holidays: 9 checks before you log off](https://daniele-michelin.com/en/blog/website-holiday-checklist-before-christmas/) · 2026-12-22
-- [Opus 5.6 is here in Claude Code: 5 things to do right now](https://daniele-michelin.com/en/blog/claude-code-opus-5-6/) · 2026-12-22
 <!-- BLOG:END -->
 
 #### Free tools & reference for admins
