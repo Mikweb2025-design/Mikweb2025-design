@@ -30,11 +30,11 @@ $ systemctl status daniele-michelin
 
 #### Latest from the blog
 <!-- BLOG:START -->
+- [Roundtable Meetings now has a live demo. Nextcloud app or standalone: which one?](https://daniele-michelin.com/en/blog/roundtable-meetings-demo-nextcloud-vs-standalone/) · 2026-12-31
+- [AI agents need guardrails: test mode, human approval, hard limits and a log](https://daniele-michelin.com/en/blog/ai-agents-guardrails/) · 2026-12-31
+- [n8n workflow #8: tonight's top Hacker News stories, each explained in one sentence by AI](https://daniele-michelin.com/en/blog/n8n-week-8-hacker-news-ai-digest/) · 2026-12-31
+- [No Nextcloud, but you want video meetings on your own server? That is what Roundtable Meetings is for](https://daniele-michelin.com/en/blog/self-hosted-video-meetings-without-nextcloud/) · 2026-12-30
 - [Incident note: Nextcloud stuck in maintenance mode: how to fix](https://daniele-michelin.com/en/blog/incident-note-nextcloud-maintenance-mode/) · 2026-12-30
-- [Round Table is now in the Nextcloud App Store: a tour in pictures through the app that makes meetings shorter](https://daniele-michelin.com/en/blog/round-table-nextcloud-app-store/) · 2026-12-29
-- [journalctl in practice: filter your logs instead of scrolling forever](https://daniele-michelin.com/en/blog/journalctl-filter-logs/) · 2026-12-28
-- [Cookie Mountain: an n8n workflow that gets you moving again after the holidays](https://daniele-michelin.com/en/blog/cookie-mountain-n8n-walking-plan/) · 2026-12-27
-- [Incident note: SSH: Permission denied (publickey) – fix](https://daniele-michelin.com/en/blog/incident-note-ssh-permission-denied-publickey/) · 2026-12-26
 <!-- BLOG:END -->
 
 #### Free tools & reference for admins
