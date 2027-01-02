@@ -30,11 +30,11 @@ $ systemctl status daniele-michelin
 
 #### Latest from the blog
 <!-- BLOG:START -->
+- [Your own meeting room in a minute: 5 things to try in the demo](https://daniele-michelin.com/en/blog/try-roundtable-demo-5-minute-test/) · 2027-01-02
+- [What do your software subscriptions cost? I built a till receipt for it](https://daniele-michelin.com/en/blog/what-software-subscriptions-cost-receipt/) · 2027-01-01
 - [Roundtable Meetings now has a live demo. Nextcloud app or standalone: which one?](https://daniele-michelin.com/en/blog/roundtable-meetings-demo-nextcloud-vs-standalone/) · 2026-12-31
 - [AI agents need guardrails: test mode, human approval, hard limits and a log](https://daniele-michelin.com/en/blog/ai-agents-guardrails/) · 2026-12-31
 - [n8n workflow #8: tonight's top Hacker News stories, each explained in one sentence by AI](https://daniele-michelin.com/en/blog/n8n-week-8-hacker-news-ai-digest/) · 2026-12-31
-- [No Nextcloud, but you want video meetings on your own server? That is what Roundtable Meetings is for](https://daniele-michelin.com/en/blog/self-hosted-video-meetings-without-nextcloud/) · 2026-12-30
-- [Incident note: Nextcloud stuck in maintenance mode: how to fix](https://daniele-michelin.com/en/blog/incident-note-nextcloud-maintenance-mode/) · 2026-12-30
 <!-- BLOG:END -->
 
 #### Free tools & reference for admins
